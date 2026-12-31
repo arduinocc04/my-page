@@ -1,0 +1,9 @@
+default: ko
+
+languages:
+  ko:
+    inlinks: "참조하는 페이지"
+  en:
+    inlinks: "Inlinks"
+  jp:
+    inlinks: "参照ページ"

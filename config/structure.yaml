@@ -1,0 +1,7 @@
+sections:
+  blog:
+    type: article
+  projects:
+    type: project
+  about:
+    type: page

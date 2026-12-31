@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  {% if description %}
+  <meta name="description" content="{{ description }}">
+  {% endif %}
+</head>
+<body>
+  <main data-page="{{ page_id }}" data-section="{{ section }}">
+    <article class="about-page">
+      <header>
+        <h1>{{ title }}</h1>
+      </header>
+      {{ content }}
+      {{ inlinks }}
+    </article>
+  </main>
+</body>
+</html>
