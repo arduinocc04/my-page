@@ -18,3 +18,4 @@ lang: ko
 LaTeX이나 Markdown으로 글을 작성하면 자동으로 html로 변환되어 블로그에 딱 올라갔으면 좋겠다..
 Markdown은 그게 쉬운데 LaTeX은 어려워보임..
 수정한 기록이 쭉 남았으면 좋겠다.
+[[blog/new_blog]]
