@@ -1,8 +1,7 @@
 ---
 title: 블로그 만드는 중..
-summary: Next.js를 이용하여 블로그를 만들고 있다.
-thumbnail_src: https://images.unsplash.com/photo-1688393052124-a513ec11f25a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80
-date: 2023-07-09
+description: Next.js를 이용하여 블로그를 만들고 있다.
+lang: ko
 ---
 # 나를 위한 페이지를 만들고 있다.
 다음을 모아둘 예정이다.
