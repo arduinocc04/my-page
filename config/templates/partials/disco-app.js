@@ -1,0 +1,559 @@
+(function (global) {
+  "use strict";
+
+  var DiscoSystem = global.DiscoSystem;
+  var AnswerType = global.AnswerType;
+  var discoInst = global.discoInst;
+
+  if (!DiscoSystem || !AnswerType || !discoInst) {
+    return;
+  }
+
+  var SUPPORTED_LOCALES = ["ko", "en", "jp"];
+
+  var DISCO_MESSAGES = {
+    ko: {
+      disco: {
+        langhelper: "언어 도우미",
+        "easy-success": "[하찮음: 성공]"
+      },
+      discoSays: {
+        understood: "이 언어를 이해하실 수 있으신가요?",
+        "change-lang": "언어를 변경하고 싶으신가요?"
+      },
+      discoQuestions: {
+        en: "영어, English",
+        ko: "이대로 가겠습니다.",
+        jp: "일본어, 日本語"
+      }
+    },
+    en: {
+      disco: {
+        langhelper: "Language Helper",
+        "easy-success": "[easy: success]"
+      },
+      discoSays: {
+        understood: "Can you understand this language?",
+        "change-lang": "Do you want to change language?"
+      },
+      discoQuestions: {
+        en: "Nah, I'll do this language.",
+        ko: "Korean, 한국어",
+        jp: "Japanese, 日本語"
+      }
+    },
+    jp: {
+      disco: {
+        langhelper: "言語　ヘルパー",
+        "easy-success": "[安い: 成功]"
+      },
+      discoSays: {
+        understood: "この言語ができますか？",
+        "change-lang": "言語を変えて欲しいですか?"
+      },
+      discoQuestions: {
+        en: "英語、English",
+        ko: "韓国語、한국어",
+        jp: "この言語で続く"
+      }
+    }
+  };
+
+  function normalizeLanguage(context) {
+    var value = (context && (context.language || context.lang)) || "ko";
+    var primary = String(value).split("-")[0].toLowerCase();
+    return SUPPORTED_LOCALES.indexOf(primary) >= 0 ? primary : "ko";
+  }
+
+  function translate(language, namespace, key) {
+    var languageMessages = DISCO_MESSAGES[language] || {};
+    var namespaceMessages = languageMessages[namespace];
+    if (
+      namespaceMessages &&
+      Object.prototype.hasOwnProperty.call(namespaceMessages, key)
+    ) {
+      return namespaceMessages[key];
+    }
+
+    var defaultMessages = DISCO_MESSAGES.ko[namespace] || {};
+    if (Object.prototype.hasOwnProperty.call(defaultMessages, key)) {
+      return defaultMessages[key];
+    }
+    return key;
+  }
+
+  function logicalUrl(context, targetLanguage, logicalId) {
+    var pageId = (context && context.pageId) || "";
+    var depth = pageId.split("/").filter(function (part) {
+      return part.length > 0;
+    }).length;
+
+    var targetId =
+      logicalId === undefined || logicalId === null
+        ? (context && context.logicalId) || ""
+        : logicalId;
+
+    var target = targetLanguage;
+    if (targetId) {
+      target += "/" + targetId;
+    }
+    target += "/";
+
+    var prefix = "";
+    for (var i = 0; i < depth; ++i) {
+      prefix += "../";
+    }
+    return prefix + target;
+  }
+
+  function navigate(url) {
+    if (global.location) {
+      global.location.href = url;
+    }
+  }
+
+  function addLangDialogues(context) {
+    var language = normalizeLanguage(context);
+    var langHelper = {
+      name: "langhelper",
+      type: ""
+    };
+
+    var otherLocales = SUPPORTED_LOCALES.filter(function (locale) {
+      return locale !== language;
+    });
+
+    var answers = [
+      {
+        content: language,
+        type: AnswerType.normal,
+        callback: function () {}
+      }
+    ].concat(
+      otherLocales.map(function (locale) {
+        return {
+          content: locale,
+          type: AnswerType.normal,
+          callback: function () {
+            navigate(logicalUrl(context, locale, context.logicalId));
+          }
+        };
+      })
+    );
+
+    DiscoSystem.say(langHelper, [], "understood", function () {}, "easy-success")
+      .question(
+        langHelper,
+        [],
+        "change-lang",
+        answers,
+        function () {},
+        "easy-success"
+      );
+  }
+
+  function buildTutorAnswers(context) {
+    var language = normalizeLanguage(context);
+    return [
+      {
+        content: "홈",
+        type: AnswerType.whiteTry,
+        callback: function () {
+          navigate(logicalUrl(context, language, ""));
+        }
+      },
+      {
+        content: "블로그",
+        type: AnswerType.redTry,
+        callback: function () {
+          navigate(logicalUrl(context, language, "blog"));
+        }
+      },
+      {
+        content: "프로젝트",
+        type: AnswerType.normal,
+        callback: function () {
+          navigate(logicalUrl(context, language, "projects"));
+        }
+      },
+      {
+        content: "여어어어엉원히 이곳에 남아있는다.",
+        type: AnswerType.normal,
+        callback: function () {}
+      }
+    ];
+  }
+
+  function addDialogueSpeakers() {
+    return {
+      conceptualization: {
+        name: "개념화",
+        type: "intellect"
+      },
+      innerWorld: {
+        name: "내면세계",
+        type: "psyche"
+      },
+      halfLight: {
+        name: "어스름",
+        type: "physique"
+      },
+      perceptionSmell: {
+        name: "지각 (후각)",
+        type: "motorics"
+      },
+      tutorialHelper: {
+        name: "튜토리얼 도우미",
+        type: ""
+      },
+      tutor: {
+        name: "튜토리얼",
+        type: ""
+      }
+    };
+  }
+
+  function addElysiumQuotes(speakers) {
+    DiscoSystem.say(
+      speakers.conceptualization,
+      [],
+      "인생은 고달프지마아이아안. 우리는 나아간다아아아아아...",
+      function () {},
+      "[쉬움: 성공]"
+    )
+      .say(
+        speakers.innerWorld,
+        [],
+        "왜 우리는 이 세상을 등진채... 그저 떠나고, 또 떠나야만 하는거지?",
+        function () {},
+        "[쉬움: 성공]"
+      )
+      .say(
+        speakers.halfLight,
+        [],
+        "온다. 죽음이",
+        function () {},
+        "[쉬움: 성공]"
+      )
+      .say(
+        speakers.perceptionSmell,
+        [],
+        "당신이 발견한 껌 종이와 *정확히* 일치하는 냄새예요. 똑같은 껌인가 봐요...",
+        function () {},
+        "[쉬움: 성공]"
+      );
+  }
+
+  function addTutorDialogue(context, speakers) {
+    DiscoSystem.say(
+      speakers.tutor,
+      [],
+      "안녕하세요!",
+      function () {},
+      "[하찮음: 성공]"
+    )
+      .say(
+        speakers.tutor,
+        [],
+        "반갑습니다.",
+        function () {},
+        "[하찮음: 성공]"
+      )
+      .question(
+        speakers.tutor,
+        [],
+        "어디로 가시겠습니까?",
+        buildTutorAnswers(context),
+        function () {},
+        "[하찮음: 성공]"
+      )
+      .say(
+        { name: "1", type: "" },
+        [],
+        "1",
+        function () {},
+        "[하찮음: 성공]"
+      )
+      .newRoute()
+      .say(
+        { name: "2", type: "" },
+        [],
+        "2",
+        function () {},
+        "[하찮음: 성공]"
+      )
+      .newRoute()
+      .say(
+        { name: "3", type: "" },
+        [],
+        "3",
+        function () {},
+        "[하찮음: 성공]"
+      )
+      .newRoute()
+      .say(
+        { name: "4", type: "" },
+        [],
+        "4",
+        function () {},
+        "[하찮음: 성공]"
+      );
+  }
+
+  function addDialogues(context) {
+    var speakers = addDialogueSpeakers();
+
+    DiscoSystem.say(
+      speakers.tutorialHelper,
+      [],
+      "이 웹사이트는 제가 좋아하는 게임을 위주로 구성했습니다.",
+      function () {},
+      ""
+    ).say(
+      speakers.tutorialHelper,
+      [],
+      "화면의 왼쪽은 게임 NieR: Automata의 설정창 디자인을 바탕으로 구성되었고, 오른쪽은 게임 Disco Elysium의 대화창 디자인을 바탕으로 구성되었습니다.",
+      function () {},
+      ""
+    );
+
+    addElysiumQuotes(speakers);
+    addTutorDialogue(context, speakers);
+  }
+
+  function addAboutDialogues(context) {
+    var speakers = addDialogueSpeakers();
+    addElysiumQuotes(speakers);
+    addTutorDialogue(context, speakers);
+  }
+
+  function createSayEntry(speaker, level, content, past) {
+    return {
+      kind: "say",
+      speaker: speaker || { name: "", type: "" },
+      level: level || "",
+      content: content || "",
+      past: !!past
+    };
+  }
+
+  function DiscoApp(context) {
+    this.context = context || {};
+    this.language = normalizeLanguage(this.context);
+    this.root = null;
+    this.transcript = [];
+    this.continueButton = null;
+  }
+
+  DiscoApp.prototype.init = function () {
+    this.root = global.document
+      ? global.document.getElementById("disco-dialogue")
+      : null;
+    if (!this.root) {
+      return;
+    }
+    this.render();
+    this.scrollToBottom();
+  };
+
+  DiscoApp.prototype.createSayElement = function (entry) {
+    var sayDiv = global.document.createElement("div");
+    sayDiv.className = "say-div" + (entry.past ? " past" : "");
+
+    var say = global.document.createElement("span");
+    say.className = "say";
+
+    var speaker = global.document.createElement("span");
+    var speakerType = entry.speaker && entry.speaker.type ? entry.speaker.type : "";
+    speaker.className = ("speaker " + speakerType).trim();
+    speaker.textContent = translate(
+      this.language,
+      "disco",
+      entry.speaker ? entry.speaker.name : ""
+    );
+
+    var level = global.document.createElement("span");
+    level.className = "say-level";
+    level.textContent = "\u00a0" + translate(this.language, "disco", entry.level);
+
+    say.appendChild(speaker);
+    say.appendChild(level);
+    say.appendChild(
+      global.document.createTextNode(
+        "\u00a0\u2013\u00a0" +
+          translate(this.language, "discoSays", entry.content)
+      )
+    );
+    sayDiv.appendChild(say);
+    return sayDiv;
+  };
+
+  DiscoApp.prototype.createQuestionElement = function (entry) {
+    var self = this;
+    var questionDiv = global.document.createElement("div");
+    questionDiv.className = "say-div";
+
+    entry.answers.forEach(function (answer, index) {
+      var link = global.document.createElement("a");
+      link.href = "javascript:void(0);";
+
+      var answerDiv = global.document.createElement("div");
+      if (answer.type === AnswerType.normal) {
+        answerDiv.className = "normal-q";
+      } else if (answer.type === AnswerType.whiteTry) {
+        answerDiv.className = "white-try";
+      } else {
+        answerDiv.className = "red-try";
+      }
+
+      var content = global.document.createElement("span");
+      var number = global.document.createElement("span");
+      number.className = "speaker";
+      number.textContent = (index + 1) + ".\u00a0\u2013\u00a0";
+      content.appendChild(number);
+      content.appendChild(
+        global.document.createTextNode(
+          translate(self.language, "discoQuestions", answer.content)
+        )
+      );
+      answerDiv.appendChild(content);
+      link.appendChild(answerDiv);
+
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        if (typeof answer.callback === "function") {
+          answer.callback();
+        }
+        self.addChild(index);
+      });
+
+      questionDiv.appendChild(link);
+    });
+
+    return questionDiv;
+  };
+
+  DiscoApp.prototype.render = function () {
+    var self = this;
+    if (!this.root) {
+      return;
+    }
+
+    this.root.textContent = "";
+
+    this.transcript.forEach(function (entry) {
+      var wrapper = global.document.createElement("div");
+      var element =
+        entry.kind === "question"
+          ? self.createQuestionElement(entry)
+          : self.createSayElement(entry);
+      wrapper.appendChild(element);
+      self.root.appendChild(wrapper);
+    });
+
+    var continueLink = global.document.createElement("a");
+    continueLink.href = "javascript:void(0);";
+    continueLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      self.addChild(0);
+    });
+
+    var continueButton = global.document.createElement("div");
+    continueButton.className = "disco-block-btn";
+    continueButton.id = "continue-btn";
+    continueButton.textContent = "CONTINUE >";
+    continueLink.appendChild(continueButton);
+    this.root.appendChild(continueLink);
+    this.continueButton = continueLink;
+  };
+
+  DiscoApp.prototype.addChild = function (index) {
+    var dialogue = discoInst.next(index);
+    if (!dialogue) {
+      return;
+    }
+
+    if (this.transcript.length > 0) {
+      var lastIndex = this.transcript.length - 1;
+      var last = this.transcript[lastIndex];
+      if (last.kind === "question") {
+        var selected = last.answers[index];
+        if (selected) {
+          this.transcript[lastIndex] = createSayEntry(
+            { name: "나", type: "me" },
+            "",
+            selected.content,
+            false
+          );
+        }
+      }
+    }
+
+    for (var i = this.transcript.length - 1; i >= 0; --i) {
+      if (this.transcript[i].past) {
+        break;
+      }
+      this.transcript[i].past = true;
+    }
+
+    this.transcript.push(
+      createSayEntry(
+        dialogue.speaker,
+        dialogue.level,
+        dialogue.content,
+        false
+      )
+    );
+
+    if ("answers" in dialogue && Array.isArray(dialogue.answers)) {
+      this.transcript.push({
+        kind: "question",
+        answers: dialogue.answers,
+        past: false
+      });
+    }
+
+    this.render();
+    this.scrollToBottom();
+  };
+
+  DiscoApp.prototype.scrollToBottom = function () {
+    if (
+      this.continueButton &&
+      typeof this.continueButton.scrollIntoView === "function"
+    ) {
+      this.continueButton.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  function startDisco(context) {
+    var safeContext = context || {};
+    DiscoSystem.clear();
+    addLangDialogues(safeContext);
+    if (safeContext.section === "about") {
+      addAboutDialogues(safeContext);
+    } else {
+      addDialogues(safeContext);
+    }
+
+    var app = new DiscoApp(safeContext);
+    app.init();
+    global.ieumDiscoApp = app;
+    return app;
+  }
+
+  global.DISCO_MESSAGES = DISCO_MESSAGES;
+  global.startDisco = startDisco;
+  global.DiscoApp = DiscoApp;
+
+  if (typeof global.document !== "undefined") {
+    var boot = function () {
+      startDisco(global.ieumDiscoContext || {});
+    };
+    if (global.document.readyState === "loading") {
+      global.document.addEventListener("DOMContentLoaded", boot);
+    } else {
+      boot();
+    }
+  }
+})(typeof window !== "undefined" ? window : globalThis);
