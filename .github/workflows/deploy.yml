@@ -32,34 +32,13 @@ jobs:
           python -m pip install \
             "git+https://github.com/arduinocc04/ieum.git@main"
 
-      - name: Cache TinyTeX
-        id: tinytex-cache
-        uses: actions/cache@v4
-        with:
-          path: ~/.TinyTeX
-          key: tinytex-lwarp-v1-${{ runner.os }}
-
-      - name: Install TinyTeX
-        if: steps.tinytex-cache.outputs.cache-hit != 'true'
-        uses: r-lib/actions/setup-tinytex@v2
-
-      - name: Install LaTeX packages
-        if: steps.tinytex-cache.outputs.cache-hit != 'true'
+      - name: Install TeX Live
         run: |
-          tlmgr update --self
-          tlmgr install \
-            lwarp luatex \
-            ifptex verifycommand xpatch ifplatform catchfile \
-            newunicodechar comment xstring environ xifthen \
-            newfloat printlen capt-of cleveref
-
-      - name: Add TinyTeX to PATH
-        run: |
-          bin_dir="$(
-            find "$HOME/.TinyTeX/bin" \
-              -mindepth 1 -maxdepth 1 -type d | head -n 1
-          )"
-          echo "$bin_dir" >> "$GITHUB_PATH"
+          sudo apt-get update
+          sudo apt-get install -y \
+            texlive-luatex \
+            texlive-latex-recommended \
+            texlive-latex-extra
 
       - name: Verify LaTeX
         run: |
