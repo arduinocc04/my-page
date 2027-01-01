@@ -40,12 +40,17 @@ jobs:
             texlive-latex-recommended \
             texlive-latex-extra \
             texlive-lang-korean \
-            texlive-lang-japanese
+            texlive-lang-japanese \
+            texlive-extra-utils \
+            poppler-utils
 
       - name: Verify LaTeX
         run: |
           command -v lualatex
           command -v lwarpmk
+          command -v pdftotext
+          command -v pdftocairo
+          command -v pdfcrop
           kpsewhich oblivoir.cls
           kpsewhich ifptex.sty
           lualatex --version | head -n 1
