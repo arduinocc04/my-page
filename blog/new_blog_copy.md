@@ -1,5 +1,4 @@
 ---
-title: 블로그 만드는 중..
 description: Next.js를 이용하여 블로그를 만들고 있다.
 lang: ko
 ---

@@ -1,4 +1,3 @@
----
-title: disco-parrot
----
+# disco-parrot
+
 Disco Elysium quote on wallpaper
