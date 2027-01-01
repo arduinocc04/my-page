@@ -38,12 +38,16 @@ jobs:
           sudo apt-get install -y \
             texlive-luatex \
             texlive-latex-recommended \
-            texlive-latex-extra
+            texlive-latex-extra \
+            texlive-lang-korean \
+            texlive-lang-japanese
 
       - name: Verify LaTeX
         run: |
           command -v lualatex
           command -v lwarpmk
+          kpsewhich oblivoir.cls
+          kpsewhich ifptex.sty
           lualatex --version | head -n 1
 
       - name: Build site
