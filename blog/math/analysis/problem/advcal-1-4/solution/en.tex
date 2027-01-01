@@ -1,0 +1,39 @@
+\documentclass[a4paper]{oblivoir}
+\title{ADV CAL 1 \# 1.4}
+\author{조다니엘}
+\date{\today}
+
+\usepackage{fapapersize}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usefapapersize{*,*,10mm,*,10mm,*}
+
+\begin{document}
+\maketitle
+\subsection{$\forall r \in \mathbb{R}\setminus\mathbb{Q}, E = \{nr + m: n, m \in \mathbb{Z}\}$ is dense in $\mathbb R$}
+Let $a, b \in \mathbb{R}, r \in \mathbb{R}\setminus\mathbb{Q}$ be given with $a < b$. \\
+Let $D:= \{nr - \lfloor nr \rfloor: n \in \mathbb{Z}\}$. Then $0 \leq x < 1 \ \ \forall x \in D$ and $D$ is infinite. \\
+$\because$ Suppose not, i.e., $\exists n, m \in \mathbb{Z}$ with $n \neq m$ such that $nr - \lfloor nr \rfloor = mr - \lfloor mr \rfloor \Rightarrow nr -mr = \lfloor nr \rfloor - \lfloor mr \rfloor \Rightarrow r = \frac{\lfloor nr \rfloor - \lfloor mr \rfloor}{n - m} \in \mathbb{Q}$ Which leads to contradiction that $r \in \mathbb{R} \setminus \mathbb{Q}$.\\
+However, if $0 \leq x \pm y < 1$ for $x, y \in D$ then $x \pm y \in D$. \\
+$\because \exists! n_1, n_2 \in \mathbb{Z}$ such that $x = n_1r - \lfloor n_1r\rfloor, y = n_2r - \lfloor n_2r \rfloor$.
+\begin{align*}
+x \pm y &= (n_1r - \lfloor n_1r\rfloor) \pm (n_2r - \lfloor n_2r\rfloor) \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) - \underbrace{\lfloor n_1r \pm n_2r - (\lfloor n_1r \rfloor \pm \lfloor n_2r \rfloor) \rfloor}_{0} \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) - \lfloor n_1r \pm n_2r\rfloor + (\lfloor n_1r \rfloor \pm \lfloor n_2r \rfloor) \\
+&= (n_1 \pm n_2)r - \lfloor (n_1 \pm n_2)r\rfloor
+\end{align*}
+Since $n_1 \pm n_2 \in \mathbb{Z}, x \pm y \in D$. \\
+By Bolzano-Weierstrass theorem, $\exists \{x_n\} \subset D$ which is convergent. That is, $\{x_n\}$ is a Cauchy sequence. Thus, $\forall \varepsilon > 0, \exists n, m \in \mathbb{N}$ such that $|x_n - x_m| < \min\{\varepsilon, 1\}$. Hence, $\forall \varepsilon > 0, \exists x \in D$ such that $x = |x_n - x_m| < \varepsilon$. \\
+Let $a^\prime := a - \lfloor a\rfloor$ and $b^\prime := b - \lfloor b \rfloor$.
+If $a^\prime \geq b^\prime$ and $a^\prime \neq 0$ then choosing $n = 0$ and $m = \lfloor a\rfloor + 1$ is sufficient.
+If $a^\prime = b^\prime = 0$, then $n = 1$ and $m = a - \lfloor r\rfloor$ is sufficient since $0 < r - \lfloor r\rfloor < 1$. \\
+Hence, assume $a^\prime < b^\prime$. Then, $\exists x \in D$ with $x < \frac{b^\prime - a^\prime}{2}$. Then, $a^\prime < a^\prime + x \leq x\left(\left\lfloor \frac{a^\prime}{x} \right\rfloor + 1\right) < a^\prime + 2x < b^\prime$ since $\frac{a^\prime}{x} + 1 \leq \left\lfloor\frac{a^\prime}{x} \right\rfloor + 1 < \frac{a^\prime}{x} + 2$.
+Choose $k \in \mathbb{Z}$ such that $x = kr - \lfloor kr\rfloor$. Then choose $n = k\times \left(\left\lfloor \frac{a^\prime}{x}\right\rfloor + 1\right), m = \lfloor a \rfloor - \lfloor nr \rfloor$.
+
+\subsection{$\sup\{\sin n:n \in \mathbb{Z}\} = 1$(박성호)}
+Let $E := \{\sin n: n \in \mathbb{Z}\}$. Then $1$ is an upper bound of $E$.
+Let $D := \{2\pi n + m: n, m \in \mathbb{Z}\}$.
+Suppose $1$ is not the supremum of $E$. That is, $\exists \alpha \in \mathbb{R}$ with $\alpha < 1$ such that $\sin n \leq \alpha \ \forall n \in \mathbb{Z}$.
+However, Since $D$ is dense in $\mathbb{R}$, $\exists n, m \in\mathbb{Z}$ such that $\arcsin(\alpha) < 2\pi n + m < \frac \pi 2$. That is, $\alpha < \sin(m)$ which leads to contradiction.
+\end{document}
