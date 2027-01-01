@@ -1,4 +1,4 @@
-/* Base layout (ported from config/app/styles/layout.css) */
+/* Base two-pane layout */
 html,
 body {
   height: 100%;
@@ -78,7 +78,7 @@ body {
   }
 }
 
-/* Main content typography (ported from config/app/styles/added-yorha.css) */
+/* Main content typography */
 input:read-only,
 button:disabled,
 .button-disabled {
@@ -223,7 +223,7 @@ figcaption {
   width: 20vw;
 }
 
-/* Disco Elysium dialogue panel (ported from config/component/disco.css) */
+/* Disco Elysium dialogue panel */
 .disco-wrapper {
   display: grid;
   grid-template-columns: repeat(24, 1fr);
