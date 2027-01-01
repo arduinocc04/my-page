@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  {% if description %}
+  <meta name="description" content="{{ description }}">
+  {% endif %}
+  <style>
+{% autoescape false %}
+{% include "partials/disco.css" %}
+{% endautoescape %}
+  </style>
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <div class="main-wrapper">
+    <div class="main-yorha"
+         data-lang="{{ lang }}"
+         data-language="{{ language }}"
+         data-page-id="{{ page_id }}"
+         data-logical-id="{{ logical_id }}"
+         data-section="{{ section }}"
+         data-is-virtual="{{ is_virtual | tojson }}">
+      {% block body %}{% endblock %}
+    </div>
+    <div class="main-disco">
+      <div class="disco-wrapper">
+        <div class="disco-outline left"></div>
+        <div class="disco-main">
+          <div class="disco-dialogue" id="disco-dialogue"></div>
+        </div>
+        <div class="disco-outline right"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.ieumDiscoContext = {
+      lang: {{ lang | tojson }},
+      language: {{ language | tojson }},
+      pageId: {{ page_id | tojson }},
+      logicalId: {{ logical_id | tojson }},
+      section: {{ section | tojson }},
+      isVirtual: {{ is_virtual | tojson }}
+    };
+  </script>
+  <script>
+{% autoescape false %}
+{% include "partials/disco-system.js" %}
+{% endautoescape %}
+  </script>
+  <script>
+{% autoescape false %}
+{% include "partials/disco-messages.js" %}
+{% endautoescape %}
+  </script>
+  <script>
+{% autoescape false %}
+{% include "partials/disco-app.js" %}
+{% endautoescape %}
+  </script>
+  <script>
+{% autoescape false %}
+{% include "partials/navigation.js" %}
+{% endautoescape %}
+  </script>
+</body>
+</html>
