@@ -344,20 +344,21 @@
       entry.display && entry.display.level !== undefined
         ? entry.display.level
         : translate(this.language, "disco", entry.level);
-    level.textContent = "\u00a0" + levelText;
 
     say.appendChild(speaker);
-    say.appendChild(level);
+    if (levelText) {
+      level.textContent = levelText;
+      say.appendChild(level);
+    }
+
+    var contentLine = global.document.createElement("span");
+    contentLine.className = "say-content";
     var contentText =
       entry.display && entry.display.content !== undefined
         ? entry.display.content
         : translate(this.language, "discoSays", entry.content);
-    say.appendChild(
-      global.document.createTextNode(
-        "\u00a0\u2013\u00a0" +
-          contentText
-      )
-    );
+    contentLine.textContent = "\u2013\u00a0" + contentText;
+    say.appendChild(contentLine);
     sayDiv.appendChild(say);
     return sayDiv;
   };
@@ -365,7 +366,7 @@
   DiscoApp.prototype.createQuestionElement = function (entry) {
     var self = this;
     var questionDiv = global.document.createElement("div");
-    questionDiv.className = "say-div";
+    questionDiv.className = "say-div question-div";
 
     var answers = Array.isArray(entry.answers) ? entry.answers : [];
     var labels = Array.isArray(entry.labels) ? entry.labels : [];
