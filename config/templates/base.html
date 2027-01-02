@@ -61,6 +61,19 @@
         <div class="disco-outline right"></div>
       </div>
     </div>
+    <nav class="compact-nav">
+      <div class="compact-nav-row">
+        <button type="button" data-compact-section="">home</button>
+        <button type="button" data-compact-section="blog">blog</button>
+        <button type="button" data-compact-section="projects">projects</button>
+        <button type="button" data-compact-section="about">about</button>
+      </div>
+      <div class="compact-nav-row">
+        <button type="button" data-compact-language="ko">한국어</button>
+        <button type="button" data-compact-language="en">English</button>
+        <button type="button" data-compact-language="jp">日本語</button>
+      </div>
+    </nav>
   </div>
   <script>
     window.ieumDiscoContext = {
@@ -90,6 +103,11 @@
   <script>
 {% autoescape false %}
 {% include "partials/navigation.js" %}
+{% endautoescape %}
+  </script>
+  <script>
+{% autoescape false %}
+{% include "partials/compact-nav.js" %}
 {% endautoescape %}
   </script>
 </body>
