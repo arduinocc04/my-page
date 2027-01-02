@@ -12,6 +12,33 @@
 {% include "partials/disco.css" %}
 {% endautoescape %}
   </style>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      },
+      startup: {
+        pageReady: () => {
+          document.querySelectorAll('eq').forEach((element) => {
+            element.replaceWith(
+              document.createTextNode('\\(' + element.textContent + '\\)')
+            );
+          });
+          document.querySelectorAll('eqn').forEach((element) => {
+            element.replaceWith(
+              document.createTextNode('\\[' + element.textContent + '\\]')
+            );
+          });
+          return MathJax.startup.defaultPageReady();
+        }
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   {% block head %}{% endblock %}
 </head>
 <body>
