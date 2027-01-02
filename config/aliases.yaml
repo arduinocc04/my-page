@@ -1,0 +1,896 @@
+2d-game:
+  ko: ["2D 게임", "2d 게임"]
+  en: ["2D game"]
+  jp: ["2Dゲーム"]
+3d-game:
+  ko: ["3D 게임", "3d 게임"]
+  en: ["3D game"]
+  jp: ["3Dゲーム"]
+ableton:
+  ko: ["에이블톤", "Ableton"]
+  en: ["Ableton"]
+  jp: ["Ableton"]
+action:
+  ko: ["행동"]
+  en: ["action"]
+  jp: ["行動"]
+dependent-origination:
+  ko: ["연기"]
+  en: ["dependent origination"]
+  jp: ["縁起"]
+anatta:
+  ko: ["무아"]
+  en: ["anatta", "non-self"]
+  jp: ["無我"]
+annabelle:
+  ko: ["에나벨"]
+  en: ["Annabelle"]
+  jp: ["アナベル"]
+anime:
+  ko: ["애니메이션"]
+  en: ["anime"]
+  jp: ["アニメ"]
+anime-direction:
+  ko: ["애니메이션 연출"]
+  en: ["anime direction"]
+  jp: ["アニメ演出"]
+answer:
+  ko: ["답"]
+  en: ["answer"]
+  jp: ["答え"]
+ape-out:
+  ko: ["APE OUT"]
+  en: ["APE OUT"]
+  jp: ["APE OUT"]
+art:
+  ko: ["예술"]
+  en: ["art"]
+  jp: ["芸術"]
+art-museum:
+  ko: ["미술관"]
+  en: ["art museum"]
+  jp: ["美術館"]
+arturia-minilab-mk2:
+  ko: ["Arturia Minilab mk2"]
+  en: ["Arturia Minilab mk2"]
+  jp: ["Arturia Minilab mk2"]
+atmosphere:
+  ko: ["분위기"]
+  en: ["atmosphere"]
+  jp: ["雰囲気"]
+author:
+  ko: ["작가"]
+  en: ["author"]
+  jp: ["作家"]
+automation:
+  ko: ["오토메이션"]
+  en: ["automation"]
+  jp: ["オートメーション"]
+axiom:
+  ko: ["공리"]
+  en: ["axiom"]
+  jp: ["公理"]
+bacchus-bjm-3-rsm:
+  ko: ["바커스 BJM-3-RSM"]
+  en: ["Bacchus BJM-3-RSM"]
+  jp: ["Bacchus BJM-3-RSM"]
+bada-games:
+  ko: ["BADA GAMES"]
+  en: ["BADA GAMES"]
+  jp: ["BADA GAMES"]
+bass:
+  ko: ["베이스"]
+  en: ["bass"]
+  jp: ["ベース"]
+beat:
+  ko: ["박자"]
+  en: ["beat"]
+  jp: ["拍子"]
+beautiful:
+  ko: ["예쁘다", "예뻐", "예쁘", "예쁜"]
+  en: ["beautiful", "pretty"]
+  jp: ["美しい"]
+being-moved:
+  ko: ["감동"]
+  en: ["being moved"]
+  jp: ["感動"]
+blog:
+  ko: ["블로그"]
+  en: ["blog"]
+  jp: ["ブログ"]
+book:
+  ko: ["책"]
+  en: ["book"]
+  jp: ["本"]
+book-club:
+  ko: ["독서모임"]
+  en: ["book club"]
+  jp: ["読書会"]
+book-review:
+  ko: ["독후감"]
+  en: ["book review"]
+  jp: ["読書感想文"]
+broccoli-you-too:
+  ko: ["브로콜리 너마저"]
+  en: ["Broccoli, You Too?"]
+  jp: ["ブロッコリー・ユー・トゥー?"]
+buddhism:
+  ko: ["불교"]
+  en: ["Buddhism"]
+  jp: ["仏教"]
+cakewalk:
+  ko: ["케이크워크"]
+  en: ["Cakewalk"]
+  jp: ["Cakewalk"]
+capitalism:
+  ko: ["자본주의"]
+  en: ["capitalism"]
+  jp: ["資本主義"]
+character:
+  ko: ["캐릭터"]
+  en: ["character"]
+  jp: ["キャラクター"]
+characterization:
+  ko: ["캐릭터성"]
+  en: ["characterization"]
+  jp: ["キャラクター性"]
+chord:
+  ko: ["코드"]
+  en: ["chord"]
+  jp: ["コード"]
+cinema:
+  ko: ["영화관"]
+  en: ["cinema"]
+  jp: ["映画館"]
+classic:
+  ko: ["고전"]
+  en: ["classic"]
+  jp: ["古典"]
+classic-anime:
+  ko: ["옛날 애니메이션"]
+  en: ["old anime", "classic anime"]
+  jp: ["昔のアニメ"]
+collab-cafe:
+  ko: ["콜라보카페"]
+  en: ["collaboration cafe"]
+  jp: ["コラボカフェ"]
+coming-of-age:
+  ko: ["성장물"]
+  en: ["coming-of-age story"]
+  jp: ["成長もの"]
+commentary:
+  ko: ["해설"]
+  en: ["commentary"]
+  jp: ["解説"]
+company:
+  ko: ["회사"]
+  en: ["company"]
+  jp: ["会社"]
+composition:
+  ko: ["작곡"]
+  en: ["composition"]
+  jp: ["作曲"]
+computer:
+  ko: ["컴퓨터"]
+  en: ["computer"]
+  jp: ["コンピューター"]
+computer-science:
+  ko: ["컴공"]
+  en: ["computer science"]
+  jp: ["コンピュータ科学"]
+concept:
+  ko: ["개념"]
+  en: ["concept"]
+  jp: ["概念"]
+controls:
+  ko: ["조작법"]
+  en: ["controls"]
+  jp: ["操作方法"]
+courage:
+  ko: ["용기"]
+  en: ["courage"]
+  jp: ["勇気"]
+cowboy-bebop:
+  ko: ["카우보이 비밥"]
+  en: ["Cowboy Bebop"]
+  jp: ["カウボーイビバップ"]
+culture:
+  ko: ["문화"]
+  en: ["culture"]
+  jp: ["文化"]
+definition:
+  ko: ["정의"]
+  en: ["definition"]
+  jp: ["定義"]
+delusion:
+  ko: ["망상"]
+  en: ["delusion"]
+  jp: ["妄想"]
+desire:
+  ko: ["욕망"]
+  en: ["desire"]
+  jp: ["欲望"]
+direction:
+  ko: ["연출"]
+  en: ["direction"]
+  jp: ["演出"]
+disco-elysium:
+  ko: ["디스코 엘리시움", "Disco Elysium"]
+  en: ["Disco Elysium"]
+  jp: ["ディスコ・エリジウム"]
+discipline:
+  ko: ["학문"]
+  en: ["discipline"]
+  jp: ["学問"]
+dissatisfaction:
+  ko: ["불만족"]
+  en: ["dissatisfaction"]
+  jp: ["不満"]
+drums:
+  ko: ["드럼"]
+  en: ["drums"]
+  jp: ["ドラム"]
+empathy:
+  ko: ["공감"]
+  en: ["empathy"]
+  jp: ["共感"]
+ending:
+  ko: ["엔딩"]
+  en: ["ending"]
+  jp: ["エンディング"]
+eternal-return:
+  ko: ["영원회귀"]
+  en: ["eternal return"]
+  jp: ["永劫回帰"]
+evangelion:
+  ko: ["에반게리온"]
+  en: ["Evangelion"]
+  jp: ["エヴァンゲリオン"]
+everyday-life:
+  ko: ["일상"]
+  en: ["everyday life"]
+  jp: ["日常"]
+experience:
+  ko: ["경험"]
+  en: ["experience"]
+  jp: ["経験"]
+expression:
+  ko: ["표현"]
+  en: ["expression"]
+  jp: ["表現"]
+extraordinary:
+  ko: ["비일상"]
+  en: ["the extraordinary"]
+  jp: ["非日常"]
+fantasy:
+  ko: ["환상"]
+  en: ["fantasy"]
+  jp: ["幻想"]
+fender:
+  ko: ["펜더"]
+  en: ["Fender"]
+  jp: ["Fender"]
+fiction:
+  ko: ["허구"]
+  en: ["fiction"]
+  jp: ["虚構"]
+film:
+  ko: ["영화"]
+  en: ["film"]
+  jp: ["映画"]
+fine-art:
+  ko: ["미술"]
+  en: ["fine art"]
+  jp: ["美術"]
+flow:
+  ko: ["흐름"]
+  en: ["flow"]
+  jp: ["流れ"]
+framework:
+  ko: ["틀"]
+  en: ["framework"]
+  jp: ["枠組み"]
+freedom:
+  ko: ["자유도"]
+  en: ["freedom"]
+  jp: ["自由度"]
+frieren:
+  ko: ["장송의 프리렌"]
+  en: ["Frieren"]
+  jp: ["葬送のフリーレン"]
+game:
+  ko: ["게임"]
+  en: ["game"]
+  jp: ["ゲーム"]
+generalization:
+  ko: ["일반화"]
+  en: ["generalization"]
+  jp: ["一般化"]
+girls-band-cry:
+  ko: ["걸즈밴드크라이"]
+  en: ["Girls Band Cry"]
+  jp: ["ガールズバンドクライ"]
+graduation:
+  ko: ["졸업"]
+  en: ["Graduation"]
+  jp: ["卒業"]
+graphics:
+  ko: ["그래픽"]
+  en: ["graphics"]
+  jp: ["グラフィック"]
+growth:
+  ko: ["성장"]
+  en: ["growth"]
+  jp: ["成長"]
+guitar:
+  ko: ["기타"]
+  en: ["guitar"]
+  jp: ["ギター"]
+gwandong-byeolgok:
+  ko: ["관동별곡"]
+  en: ["Gwandong Byeolgok"]
+  jp: ["関東別曲"]
+happiness:
+  ko: ["행복"]
+  en: ["happiness"]
+  jp: ["幸福"]
+haruhi-suzumiya:
+  ko: ["스즈미야 하루히의 우울"]
+  en: ["The Melancholy of Haruhi Suzumiya"]
+  jp: ["涼宮ハルヒの憂鬱"]
+horror-movie:
+  ko: ["공포영화"]
+  en: ["horror movie"]
+  jp: ["ホラー映画"]
+human:
+  ko: ["인간"]
+  en: ["human"]
+  jp: ["人間"]
+humanities:
+  ko: ["문과"]
+  en: ["humanities"]
+  jp: ["文系"]
+ideology:
+  ko: ["사상", "이데올로기"]
+  en: ["ideology"]
+  jp: ["思想", "イデオロギー"]
+imagination:
+  ko: ["상상", "상상력"]
+  en: ["imagination"]
+  jp: ["想像", "想像力"]
+imagery:
+  ko: ["심상"]
+  en: ["imagery"]
+  jp: ["心象"]
+impression:
+  ko: ["느낀점"]
+  en: ["reflections"]
+  jp: ["感想"]
+induction:
+  ko: ["귀납"]
+  en: ["induction"]
+  jp: ["帰納"]
+influence:
+  ko: ["영향"]
+  en: ["influence"]
+  jp: ["影響"]
+inner-self:
+  ko: ["내면"]
+  en: ["inner self"]
+  jp: ["内面"]
+instability:
+  ko: ["불안정"]
+  en: ["instability"]
+  jp: ["不安定"]
+instrument:
+  ko: ["악기"]
+  en: ["instrument"]
+  jp: ["楽器"]
+intuition:
+  ko: ["직관"]
+  en: ["intuition"]
+  jp: ["直感"]
+japan:
+  ko: ["일본"]
+  en: ["Japan"]
+  jp: ["日本"]
+jazzmaster:
+  ko: ["재즈마스터"]
+  en: ["Jazzmaster"]
+  jp: ["ジャズマスター"]
+judgment:
+  ko: ["심판"]
+  en: ["judgment"]
+  jp: ["審判"]
+karrot-market:
+  ko: ["당근마켓"]
+  en: ["Karrot Market"]
+  jp: ["カロットマーケット"]
+keyboard:
+  ko: ["키보드"]
+  en: ["keyboard"]
+  jp: ["キーボード"]
+korea:
+  ko: ["한국"]
+  en: ["Korea"]
+  jp: ["韓国"]
+korean:
+  ko: ["한국어"]
+  en: ["Korean"]
+  jp: ["韓国語"]
+lecture:
+  ko: ["강의"]
+  en: ["lecture"]
+  jp: ["講義"]
+liberal-arts:
+  ko: ["교양"]
+  en: ["cultural literacy", "liberal arts"]
+  jp: ["教養"]
+life:
+  ko: ["삶", "인생"]
+  en: ["life"]
+  jp: ["人生"]
+literature:
+  ko: ["문학"]
+  en: ["literature"]
+  jp: ["文学"]
+love:
+  ko: ["사랑"]
+  en: ["love"]
+  jp: ["愛"]
+lyrics:
+  ko: ["가사"]
+  en: ["lyrics"]
+  jp: ["歌詞"]
+makoto-shinkai:
+  ko: ["신카이 마코토"]
+  en: ["Makoto Shinkai"]
+  jp: ["新海誠"]
+manga:
+  ko: ["만화"]
+  en: ["manga"]
+  jp: ["漫画"]
+masterpiece:
+  ko: ["명작"]
+  en: ["masterpiece"]
+  jp: ["名作"]
+mathematics:
+  ko: ["수학"]
+  en: ["mathematics"]
+  jp: ["数学"]
+math-department:
+  ko: ["수학과"]
+  en: ["mathematics department"]
+  jp: ["数学科"]
+meaning:
+  ko: ["의미"]
+  en: ["meaning"]
+  jp: ["意味"]
+means:
+  ko: ["수단"]
+  en: ["means"]
+  jp: ["手段"]
+mecha:
+  ko: ["로봇물"]
+  en: ["mecha"]
+  jp: ["ロボットもの"]
+medium:
+  ko: ["매체"]
+  en: ["medium"]
+  jp: ["メディア"]
+melody:
+  ko: ["멜로디"]
+  en: ["melody"]
+  jp: ["メロディ"]
+memory:
+  ko: ["기억"]
+  en: ["memory"]
+  jp: ["記憶"]
+mixing:
+  ko: ["믹싱"]
+  en: ["mixing"]
+  jp: ["ミキシング"]
+modeling:
+  ko: ["모델링"]
+  en: ["modeling"]
+  jp: ["モデリング"]
+modern:
+  ko: ["현대"]
+  en: ["modern"]
+  jp: ["現代"]
+modern-person:
+  ko: ["현대인"]
+  en: ["modern person"]
+  jp: ["現代人"]
+motivation:
+  ko: ["의욕"]
+  en: ["motivation"]
+  jp: ["やる気"]
+mouse:
+  ko: ["마우스"]
+  en: ["mouse"]
+  jp: ["マウス"]
+music:
+  ko: ["음악"]
+  en: ["music"]
+  jp: ["音楽"]
+name:
+  ko: ["이름"]
+  en: ["name"]
+  jp: ["名前"]
+namuwiki:
+  ko: ["나무위키"]
+  en: ["Namuwiki"]
+  jp: ["ナムウィキ"]
+narrative:
+  ko: ["서사"]
+  en: ["narrative"]
+  jp: ["叙事"]
+nausicaa:
+  ko: ["바람계곡의 나우시카"]
+  en: ["Nausicaä of the Valley of the Wind"]
+  jp: ["風の谷のナウシカ"]
+netflix:
+  ko: ["넷플릭스"]
+  en: ["Netflix"]
+  jp: ["Netflix"]
+neural-dsp-asato:
+  ko: ["Neural DSP Asato"]
+  en: ["Neural DSP Asato"]
+  jp: ["Neural DSP Asato"]
+nier-automata:
+  ko: ["니어 오토마타"]
+  en: ["NieR:Automata"]
+  jp: ["ニーア オートマタ"]
+nier-replicant:
+  ko: ["니어 레플리칸트"]
+  en: ["NieR Replicant"]
+  jp: ["ニーア レプリカント"]
+nietzsche:
+  ko: ["니체"]
+  en: ["Nietzsche"]
+  jp: ["ニーチェ"]
+night-in-the-woods:
+  ko: ["Night in the Woods"]
+  en: ["Night in the Woods"]
+  jp: ["ナイト・イン・ザ・ウッズ"]
+novel:
+  ko: ["소설"]
+  en: ["novel"]
+  jp: ["小説"]
+olden-days:
+  ko: ["옛날"]
+  en: ["olden days"]
+  jp: ["昔"]
+omori:
+  ko: ["OMORI"]
+  en: ["OMORI"]
+  jp: ["OMORI"]
+open-world:
+  ko: ["오픈월드"]
+  en: ["open world"]
+  jp: ["オープンワールド"]
+opposition:
+  ko: ["대립"]
+  en: ["opposition"]
+  jp: ["対立"]
+otaku:
+  ko: ["오타쿠"]
+  en: ["otaku"]
+  jp: ["オタク"]
+otaku-desire:
+  ko: ["오타쿠의 욕망을 읽다"]
+  en: ["Reading Otaku Desire"]
+  jp: ["オタクの欲望を読む"]
+other-people:
+  ko: ["다른사람"]
+  en: ["other people"]
+  jp: ["他の人々"]
+painting:
+  ko: ["그림"]
+  en: ["painting"]
+  jp: ["絵画"]
+passion:
+  ko: ["열정"]
+  en: ["passion"]
+  jp: ["情熱"]
+past:
+  ko: ["과거"]
+  en: ["past"]
+  jp: ["過去"]
+person:
+  ko: ["사람"]
+  en: ["person"]
+  jp: ["人"]
+piano:
+  ko: ["피아노"]
+  en: ["piano"]
+  jp: ["ピアノ"]
+plugin:
+  ko: ["플러그인"]
+  en: ["plugin"]
+  jp: ["プラグイン"]
+plot:
+  ko: ["줄거리"]
+  en: ["plot"]
+  jp: ["あらすじ"]
+popular-culture:
+  ko: ["대중문화"]
+  en: ["popular culture"]
+  jp: ["大衆文化"]
+present:
+  ko: ["현재"]
+  en: ["present"]
+  jp: ["現在"]
+princess-mononoke:
+  ko: ["모노노케 히메"]
+  en: ["Princess Mononoke"]
+  jp: ["もののけ姫"]
+problem:
+  ko: ["문제"]
+  en: ["problem"]
+  jp: ["問題"]
+process:
+  ko: ["과정"]
+  en: ["process"]
+  jp: ["過程"]
+proposition:
+  ko: ["명제"]
+  en: ["proposition"]
+  jp: ["命題"]
+purpose:
+  ko: ["목적"]
+  en: ["purpose"]
+  jp: ["目的"]
+puzzle:
+  ko: ["퍼즐"]
+  en: ["puzzle"]
+  jp: ["パズル"]
+question:
+  ko: ["질문"]
+  en: ["question"]
+  jp: ["質問"]
+reality:
+  ko: ["현실"]
+  en: ["reality"]
+  jp: ["現実"]
+reason:
+  ko: ["이성"]
+  en: ["reason"]
+  jp: ["理性"]
+relationship:
+  ko: ["관계"]
+  en: ["relationship"]
+  jp: ["関係"]
+rhythm:
+  ko: ["리듬"]
+  en: ["rhythm"]
+  jp: ["リズム"]
+romance:
+  ko: ["낭만"]
+  en: ["romance"]
+  jp: ["ロマン"]
+salvation:
+  ko: ["구원"]
+  en: ["salvation"]
+  jp: ["救済"]
+scale:
+  ko: ["스케일"]
+  en: ["scale"]
+  jp: ["スケール"]
+school-library:
+  ko: ["학교 도서관"]
+  en: ["school library"]
+  jp: ["学校図書館"]
+screen:
+  ko: ["화면"]
+  en: ["screen"]
+  jp: ["画面"]
+sense:
+  ko: ["감각"]
+  en: ["sense"]
+  jp: ["感覚"]
+sensibility:
+  ko: ["감성"]
+  en: ["sensibility"]
+  jp: ["感性"]
+sensitive:
+  ko: ["예민"]
+  en: ["sensitive"]
+  jp: ["敏感"]
+sentence:
+  ko: ["문장"]
+  en: ["sentence"]
+  jp: ["文章"]
+shoegaze:
+  ko: ["슈게이즈"]
+  en: ["shoegaze"]
+  jp: ["シューゲイザー"]
+shonen-manga:
+  ko: ["소년만화"]
+  en: ["shonen manga"]
+  jp: ["少年漫画"]
+side-scrolling:
+  ko: ["횡스크롤"]
+  en: ["side-scrolling"]
+  jp: ["横スクロール"]
+simulation:
+  ko: ["시뮬레이션"]
+  en: ["simulation"]
+  jp: ["シミュレーション"]
+single-player:
+  ko: ["싱글플레이"]
+  en: ["single-player"]
+  jp: ["シングルプレイ"]
+society:
+  ko: ["사회"]
+  en: ["society"]
+  jp: ["社会"]
+social-conditions:
+  ko: ["사회상"]
+  en: ["social conditions"]
+  jp: ["社会相"]
+space:
+  ko: ["공간"]
+  en: ["space"]
+  jp: ["空間"]
+story:
+  ko: ["스토리"]
+  en: ["story"]
+  jp: ["ストーリー"]
+storytelling:
+  ko: ["스토리텔링"]
+  en: ["storytelling"]
+  jp: ["ストーリーテリング"]
+structure:
+  ko: ["구조"]
+  en: ["structure"]
+  jp: ["構造"]
+subculture:
+  ko: ["서브컬처", "서브컬쳐"]
+  en: ["subculture"]
+  jp: ["サブカルチャー"]
+subculture-lectures:
+  ko: ["서브컬처론 강의록"]
+  en: ["Lectures on Subculture"]
+  jp: ["サブカルチャー論講義録"]
+symbol:
+  ko: ["상징"]
+  en: ["symbol"]
+  jp: ["象徴"]
+synth:
+  ko: ["신스"]
+  en: ["synth"]
+  jp: ["シンセ"]
+taste:
+  ko: ["취향"]
+  en: ["taste"]
+  jp: ["好み"]
+theme:
+  ko: ["주제", "주제의식"]
+  en: ["theme", "thematic message"]
+  jp: ["テーマ", "主題意識"]
+theory:
+  ko: ["이론"]
+  en: ["theory"]
+  jp: ["理論"]
+thinking:
+  ko: ["생각"]
+  en: ["thinking"]
+  jp: ["考え"]
+time:
+  ko: ["시간"]
+  en: ["time"]
+  jp: ["時間"]
+title:
+  ko: ["제목"]
+  en: ["title"]
+  jp: ["タイトル"]
+tool:
+  ko: ["도구"]
+  en: ["tool"]
+  jp: ["道具"]
+translation:
+  ko: ["번역"]
+  en: ["translation"]
+  jp: ["翻訳"]
+unbearable-lightness:
+  ko: ["참을 수 없는 존재의 가벼움"]
+  en: ["The Unbearable Lightness of Being"]
+  jp: ["存在の耐えられない軽さ"]
+understanding-religion:
+  ko: ["종교의이해"]
+  en: ["Understanding Religion"]
+  jp: ["宗教の理解"]
+unreality:
+  ko: ["비현실"]
+  en: ["non-reality"]
+  jp: ["非現実"]
+virtual-instrument:
+  ko: ["가상악기"]
+  en: ["virtual instrument"]
+  jp: ["仮想楽器"]
+virtual-space:
+  ko: ["가상공간"]
+  en: ["virtual space"]
+  jp: ["仮想空間"]
+voicing:
+  ko: ["보이싱"]
+  en: ["voicing"]
+  jp: ["ボイシング"]
+wide-angle:
+  ko: ["광각"]
+  en: ["wide angle"]
+  jp: ["広角"]
+work:
+  ko: ["작품"]
+  en: ["work"]
+  jp: ["作品"]
+world:
+  ko: ["세계", "세상"]
+  en: ["world"]
+  jp: ["世界"]
+writing-style:
+  ko: ["문체"]
+  en: ["writing style"]
+  jp: ["文体"]
+icpc-sinchon:
+  ko: ["ICPC Sinchon"]
+  en: ["ICPC Sinchon"]
+  jp: ["ICPC Sinchon"]
+emotion:
+  ko: ["감정"]
+  en: ["emotion"]
+  jp: ["感情"]
+macro-perspective:
+  ko: ["거시"]
+  en: ["macro perspective"]
+  jp: ["巨視的"]
+classification:
+  ko: ["분류"]
+  en: ["classification"]
+  jp: ["分類"]
+photograph:
+  ko: ["사진"]
+  en: ["photograph"]
+  jp: ["写真"]
+west:
+  ko: ["서양"]
+  en: ["the West"]
+  jp: ["西洋"]
+era:
+  ko: ["시대"]
+  en: ["era"]
+  jp: ["時代"]
+body:
+  ko: ["신체"]
+  en: ["body"]
+  jp: ["身体"]
+ideal:
+  ko: ["이상"]
+  en: ["ideal"]
+  jp: ["理想"]
+genre:
+  ko: ["장르"]
+  en: ["genre"]
+  jp: ["ジャンル"]
+characteristic:
+  ko: ["특징"]
+  en: ["characteristic"]
+  jp: ["特徴"]
+evaluation:
+  ko: ["평가"]
+  en: ["evaluation"]
+  jp: ["評価"]
+emptiness:
+  ko: ["허무"]
+  en: ["emptiness"]
+  jp: ["虚無"]
+illusion:
+  ko: ["허상"]
+  en: ["illusion"]
+  jp: ["虚像"]
+hope:
+  ko: ["희망"]
+  en: ["hope"]
+  jp: ["希望"]
