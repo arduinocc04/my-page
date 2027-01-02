@@ -126,6 +126,7 @@ body {
 
 .main-yorha[data-writing-mode="vertical-rl"] {
   writing-mode: vertical-rl;
+  text-orientation: mixed;
   overflow-x: auto;
   overflow-y: hidden;
 }
@@ -136,8 +137,8 @@ body {
   max-width: none;
   height: 100%;
   margin: 0;
-  padding-block: clamp(1.25rem, 3vw, 2.5rem) clamp(3rem, 7vw, 5rem);
-  padding-inline: clamp(1.25rem, 3vh, 2.5rem) clamp(3rem, 8vh, 5rem);
+  padding-block: clamp(2.25rem, 6vw, 5rem) clamp(4.5rem, 10vh, 7rem);
+  padding-inline: clamp(1.25rem, 5vw, 4rem);
 }
 
 .main-yorha[data-writing-mode="vertical-rl"] article {
@@ -146,10 +147,6 @@ body {
 
 .main-yorha[data-writing-mode="vertical-rl"] article > header {
   margin: 0 0 0 clamp(2.1rem, 5vw, 3.25rem);
-}
-
-.main-yorha[data-writing-mode="vertical-rl"] article p {
-  margin: 0 0 0 1.05em;
 }
 
 .main-yorha[data-writing-mode="vertical-rl"] article h2 {
@@ -182,14 +179,6 @@ body {
   padding: 1.25em 0.8em 0.8em 1.1em;
   border-top: 3px solid var(--paper-accent);
   border-left: 0;
-}
-
-.main-yorha[data-writing-mode="vertical-rl"] article blockquote p {
-  margin: 0 0 0 0.6em;
-}
-
-.main-yorha[data-writing-mode="vertical-rl"] article blockquote p:last-child {
-  margin-left: 0;
 }
 
 .main-yorha[data-writing-mode="vertical-rl"] article pre,
@@ -390,11 +379,12 @@ article h6 {
 }
 
 article p {
-  margin: 0 0 1.05em;
+  margin: 0;
+  margin-block-end: 1.5em;
 }
 
 article p:last-child {
-  margin-bottom: 0;
+  margin-block-end: 0;
 }
 
 article strong {
@@ -460,11 +450,12 @@ article blockquote {
 }
 
 article blockquote p {
-  margin: 0 0 0.6em;
+  margin: 0;
+  margin-block-end: 0.65em;
 }
 
 article blockquote p:last-child {
-  margin-bottom: 0;
+  margin-block-end: 0;
 }
 
 article img {

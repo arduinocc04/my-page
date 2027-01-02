@@ -5,6 +5,7 @@
   var DATA_ATTRIBUTES = [
     ["lang", "data-lang"],
     ["language", "data-language"],
+    ["writingMode", "data-writing-mode"],
     ["pageId", "data-page-id"],
     ["logicalId", "data-logical-id"],
     ["section", "data-section"],
@@ -395,11 +396,49 @@
     navigateTo(targetUrl.href, { push: true });
   }
 
+  function handleVerticalWritingWheel(event) {
+    var pane = event && event.currentTarget;
+    if (
+      !pane ||
+      pane.getAttribute("data-writing-mode") !== "vertical-rl" ||
+      event.ctrlKey
+    ) {
+      return;
+    }
+
+    var deltaY = event.deltaY || 0;
+    var deltaX = event.deltaX || 0;
+    if (!deltaY || Math.abs(deltaX) >= Math.abs(deltaY)) {
+      return;
+    }
+    if (event.deltaMode === 1) {
+      deltaY *= 32;
+    } else if (event.deltaMode === 2) {
+      deltaY *= pane.clientWidth;
+    }
+
+    if (typeof event.preventDefault === "function") {
+      event.preventDefault();
+    }
+    if (typeof pane.scrollBy === "function") {
+      pane.scrollBy({ left: -deltaY, top: 0, behavior: "auto" });
+    } else {
+      pane.scrollLeft -= deltaY;
+    }
+  }
+
   function initNavigation() {
     if (global.__ieumNavigationBound) {
       return;
     }
     global.__ieumNavigationBound = true;
+
+    var pane = findMainPane(global.document);
+    if (pane && typeof pane.addEventListener === "function") {
+      pane.addEventListener("wheel", handleVerticalWritingWheel, {
+        passive: false
+      });
+    }
 
     if (
       global.document &&
@@ -415,7 +454,7 @@
       });
     }
 
-    syncContextFromPane(findMainPane(global.document));
+    syncContextFromPane(pane);
   }
 
   global.ieumNavigate = ieumNavigate;
