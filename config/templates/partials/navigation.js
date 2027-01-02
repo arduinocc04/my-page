@@ -228,6 +228,9 @@
     }
     updateDescriptionMeta(parsedDoc);
     syncContextFromPane(pane);
+    if (typeof global.ieumUpdatePageDates === "function") {
+      global.ieumUpdatePageDates(pane);
+    }
 
     if (
       options.push !== false &&

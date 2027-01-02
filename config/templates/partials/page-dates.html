@@ -1,0 +1,24 @@
+{% if published_at is defined and updated_at is defined and (published_at or updated_at) %}
+<div class="page-dates"
+     data-page-dates
+     data-published-at="{{ published_at if published_at is not none else '' }}"
+     data-updated-at="{{ updated_at if updated_at is not none else '' }}">
+  <span class="page-dates-summary"
+        tabindex="0"
+        aria-describedby="page-dates-exact">{% if language == "ko" %}수정 {% elif language in ["jp", "ja"] %}更新 {% else %}updated {% endif %}{% if updated_date is defined and updated_date %}{{ updated_date }}{% elif published_date is defined %}{{ published_date }}{% endif %}</span>
+  <span class="page-dates-exact" id="page-dates-exact" role="tooltip">
+    {% if published_at is not none %}
+    <span class="page-dates-row">
+      <span class="page-dates-label" data-page-date-label="published">{% if language == "ko" %}게시{% elif language in ["jp", "ja"] %}公開{% else %}published{% endif %}</span>
+      <time data-page-date-exact="published" datetime="{{ published_date if published_date is defined else '' }}">{{ published_date if published_date is defined else '' }}</time>
+    </span>
+    {% endif %}
+    {% if updated_at is not none %}
+    <span class="page-dates-row">
+      <span class="page-dates-label" data-page-date-label="updated">{% if language == "ko" %}수정{% elif language in ["jp", "ja"] %}更新{% else %}updated{% endif %}</span>
+      <time data-page-date-exact="updated" datetime="{{ updated_date if updated_date is defined else '' }}">{{ updated_date if updated_date is defined else '' }}</time>
+    </span>
+    {% endif %}
+  </span>
+</div>
+{% endif %}
