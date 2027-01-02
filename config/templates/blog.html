@@ -3,7 +3,7 @@
   <main data-page="{{ page_id }}" data-section="{{ section }}">
     <article class="blog-post">
       <header>
-        <h1>{{ title }}</h1>
+        <h1>{{ title_html if title_html is defined else title }}</h1>
       </header>
       {{ content }}
       {{ inlinks }}
