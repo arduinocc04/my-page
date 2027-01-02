@@ -196,6 +196,14 @@
       hardNavigate(targetUrl.href);
       return;
     }
+    var currentWritingMode =
+      getAttribute(pane, "data-writing-mode") || "horizontal-lr";
+    var nextWritingMode =
+      getAttribute(nextPane, "data-writing-mode") || "horizontal-lr";
+    if (currentWritingMode !== nextWritingMode) {
+      hardNavigate(targetUrl.href);
+      return;
+    }
 
     pane.innerHTML = nextPane.innerHTML;
 
