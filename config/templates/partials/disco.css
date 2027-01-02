@@ -124,6 +124,96 @@ body {
   background: transparent;
 }
 
+.main-yorha[data-writing-mode="vertical-rl"] {
+  writing-mode: vertical-rl;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] > main {
+  width: auto;
+  min-width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+  padding-block: clamp(1.25rem, 3vw, 2.5rem) clamp(3rem, 7vw, 5rem);
+  padding-inline: clamp(1.25rem, 3vh, 2.5rem) clamp(3rem, 8vh, 5rem);
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article {
+  height: 100%;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article > header {
+  margin: 0 0 0 clamp(2.1rem, 5vw, 3.25rem);
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article p {
+  margin: 0 0 0 1.05em;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article h2 {
+  margin: 0 2.4em 0 0.85em;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article h3 {
+  margin: 0 1.9em 0 0.65em;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article h4,
+.main-yorha[data-writing-mode="vertical-rl"] article h5,
+.main-yorha[data-writing-mode="vertical-rl"] article h6 {
+  margin: 0 1.6em 0 0.55em;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article ul,
+.main-yorha[data-writing-mode="vertical-rl"] article ol {
+  margin: 0 0 0 1.1em;
+  padding: 1.4em 0 0;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article li {
+  margin: 0 0.28em;
+  padding: 0.12em 0 0;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article blockquote {
+  margin: 0 1.5em;
+  padding: 1.25em 0.8em 0.8em 1.1em;
+  border-top: 3px solid var(--paper-accent);
+  border-left: 0;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article blockquote p {
+  margin: 0 0 0 0.6em;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article blockquote p:last-child {
+  margin-left: 0;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] article pre,
+.main-yorha[data-writing-mode="vertical-rl"] article table,
+.main-yorha[data-writing-mode="vertical-rl"] article mjx-container,
+.main-yorha[data-writing-mode="vertical-rl"] article .MathJax,
+.main-yorha[data-writing-mode="vertical-rl"] article math {
+  writing-mode: horizontal-tb;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] .inlinks {
+  margin: 0 1.5rem 0 0;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] .inlinks h2 {
+  margin: 0 0 0 1rem;
+}
+
+.main-yorha[data-writing-mode="vertical-rl"] .inlink-context {
+  padding: 0.65rem 0 0;
+  border-top: 2px solid var(--paper-line);
+  border-left: 0;
+}
+
 .main-disco {
   grid-column: 2;
   grid-row: 1;
