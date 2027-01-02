@@ -1,0 +1,41 @@
+\documentclass[a4paper]{oblivoir}
+\title{고등미적분학 1 \# 1.4}
+\author{조다니엘}
+\date{\today}
+
+\usepackage{fapapersize}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usefapapersize{*,*,10mm,*,10mm,*}
+
+\begin{document}
+\maketitle
+\textit{이 문서는 영어 원문을 AI로 번역한 버전입니다.}
+
+\subsection{$\forall r \in \mathbb{R}\setminus\mathbb{Q}, E = \{nr + m: n, m \in \mathbb{Z}\}$는 $\mathbb R$에서 조밀하다}
+$a < b$인 $a, b \in \mathbb{R}$과 $r \in \mathbb{R}\setminus\mathbb{Q}$가 주어졌다고 하자. \\
+$D:= \{nr - \lfloor nr \rfloor: n \in \mathbb{Z}\}$라 하자. 그러면 $0 \leq x < 1 \ \ \forall x \in D$이고 $D$는 무한집합이다. \\
+$\because$ 그렇지 않다고 하자. 즉 $n \neq m$인 $\exists n, m \in \mathbb{Z}$에 대해 $nr - \lfloor nr \rfloor = mr - \lfloor mr \rfloor \Rightarrow nr -mr = \lfloor nr \rfloor - \lfloor mr \rfloor \Rightarrow r = \frac{\lfloor nr \rfloor - \lfloor mr \rfloor}{n - m} \in \mathbb{Q}$가 되어 $r \in \mathbb{R} \setminus \mathbb{Q}$라는 것에 모순이다.\\
+그런데 $x, y \in D$에 대해 $0 \leq x \pm y < 1$이면 $x \pm y \in D$이다. \\
+$\because$ $x = n_1r - \lfloor n_1r\rfloor$, $y = n_2r - \lfloor n_2r \rfloor$인 $\exists! n_1, n_2 \in \mathbb{Z}$가 존재한다.
+\begin{align*}
+x \pm y &= (n_1r - \lfloor n_1r\rfloor) \pm (n_2r - \lfloor n_2r\rfloor) \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) - \underbrace{\lfloor n_1r \pm n_2r - (\lfloor n_1r \rfloor \pm \lfloor n_2r \rfloor) \rfloor}_{0} \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) - \lfloor n_1r \pm n_2r\rfloor + (\lfloor n_1r \rfloor \pm \lfloor n_2r \rfloor) \\
+&= (n_1 \pm n_2)r - \lfloor (n_1 \pm n_2)r\rfloor
+\end{align*}
+$n_1 \pm n_2 \in \mathbb{Z}$이므로 $x \pm y \in D$이다. \\
+볼차노-바이어슈트라스 정리에 의해 수렴하는 $\exists \{x_n\} \subset D$가 존재한다. 즉 $\{x_n\}$은 코시 수열이다. 따라서 $\forall \varepsilon > 0, \exists n, m \in \mathbb{N}$에 대해 $|x_n - x_m| < \min\{\varepsilon, 1\}$이다. 그러므로 $\forall \varepsilon > 0, \exists x \in D$에 대해 $x = |x_n - x_m| < \varepsilon$이다. \\
+$a^\prime := a - \lfloor a\rfloor$이고 $b^\prime := b - \lfloor b \rfloor$라 하자.
+$a^\prime \geq b^\prime$이고 $a^\prime \neq 0$이면 $n = 0$과 $m = \lfloor a\rfloor + 1$을 선택하면 충분하다.
+$a^\prime = b^\prime = 0$이면 $0 < r - \lfloor r\rfloor < 1$이므로 $n = 1$과 $m = a - \lfloor r\rfloor$가 충분하다. \\
+따라서 $a^\prime < b^\prime$이라 가정하자. 그러면 $x < \frac{b^\prime - a^\prime}{2}$인 $\exists x \in D$가 존재한다. 그러면 $\frac{a^\prime}{x} + 1 \leq \left\lfloor\frac{a^\prime}{x} \right\rfloor + 1 < \frac{a^\prime}{x} + 2$이므로 $a^\prime < a^\prime + x \leq x\left(\left\lfloor \frac{a^\prime}{x} \right\rfloor + 1\right) < a^\prime + 2x < b^\prime$이다.
+$x = kr - \lfloor kr\rfloor$인 $k \in \mathbb{Z}$를 선택하자. 그리고 $n = k\times \left(\left\lfloor \frac{a^\prime}{x}\right\rfloor + 1\right)$, $m = \lfloor a \rfloor - \lfloor nr \rfloor$을 선택하자.
+
+\subsection{$\sup\{\sin n:n \in \mathbb{Z}\} = 1$(박성호)}
+$E := \{\sin n: n \in \mathbb{Z}\}$라 하자. 그러면 $1$은 $E$의 상계이다.
+$D := \{2\pi n + m: n, m \in \mathbb{Z}\}$라 하자.
+$1$이 $E$의 최소상계가 아니라고 하자. 즉 $\sin n \leq \alpha \ \forall n \in \mathbb{Z}$인 $\exists \alpha \in \mathbb{R}$가 $\alpha < 1$로 존재한다.
+그러나 $D$가 $\mathbb{R}$에서 조밀하므로 $\arcsin(\alpha) < 2\pi n + m < \frac \pi 2$인 $\exists n, m \in\mathbb{Z}$가 존재한다. 즉 $\alpha < \sin(m)$이 되어 모순이다.
+\end{document}

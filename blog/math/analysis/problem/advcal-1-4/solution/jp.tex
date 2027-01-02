@@ -1,0 +1,40 @@
+\documentclass[a4paper]{ltjsarticle}
+\title{高等微積分学 1 \# 1.4}
+\author{曺ダニエル}
+\date{\today}
+
+\usepackage[margin=10mm]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\begin{document}
+\maketitle
+\textit{この文書は英語の原文をAIで翻訳したものです。}
+
+\subsection{$\forall r \in \mathbb{R}\setminus\mathbb{Q}, E = \{nr + m: n, m \in \mathbb{Z}\}$は$\mathbb R$で稠密である}
+$a < b$を満たす$a, b \in \mathbb{R}$と$r \in \mathbb{R}\setminus\mathbb{Q}$が与えられているとする。\\
+$D:= \{nr - \lfloor nr \rfloor: n \in \mathbb{Z}\}$とおく。すると$0 \leq x < 1 \ \ \forall x \in D$であり、$D$は無限集合である。\\
+$\because$ そうでないとする。すなわち$n \neq m$である$\exists n, m \in \mathbb{Z}$に対して$nr - \lfloor nr \rfloor = mr - \lfloor mr \rfloor \Rightarrow nr -mr = \lfloor nr \rfloor - \lfloor mr \rfloor \Rightarrow r = \frac{\lfloor nr \rfloor - \lfloor mr \rfloor}{n - m} \in \mathbb{Q}$となり、$r \in \mathbb{R} \setminus \mathbb{Q}$であることに矛盾する。\\
+しかし$x, y \in D$に対して$0 \leq x \pm y < 1$ならば$x \pm y \in D$である。\\
+$\because$ $x = n_1r - \lfloor n_1r\rfloor$, $y = n_2r - \lfloor n_2r \rfloor$となる$\exists! n_1, n_2 \in \mathbb{Z}$が存在する。
+\begin{align*}
+x \pm y &= (n_1r - \lfloor n_1r\rfloor) \pm (n_2r - \lfloor n_2r\rfloor) \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) - \underbrace{\lfloor n_1r \pm n_2r - (\lfloor n_1r \rfloor \pm \lfloor n_2r \rfloor) \rfloor}_{0} \\
+&= (n_1 \pm n_2)r - (\lfloor n_1r \rfloor \pm \lfloor n_2r\rfloor) - \lfloor n_1r \pm n_2r\rfloor + (\lfloor n_1r \rfloor \pm \lfloor n_2r \rfloor) \\
+&= (n_1 \pm n_2)r - \lfloor (n_1 \pm n_2)r\rfloor
+\end{align*}
+$n_1 \pm n_2 \in \mathbb{Z}$なので$x \pm y \in D$である。\\
+ボルツァーノ・ワイヤーシュトラースの定理により、収束する$\exists \{x_n\} \subset D$が存在する。すなわち$\{x_n\}$はコーシー列である。したがって$\forall \varepsilon > 0, \exists n, m \in \mathbb{N}$に対して$|x_n - x_m| < \min\{\varepsilon, 1\}$である。よって$\forall \varepsilon > 0, \exists x \in D$に対して$x = |x_n - x_m| < \varepsilon$である。\\
+$a^\prime := a - \lfloor a\rfloor$、$b^\prime := b - \lfloor b \rfloor$とおく。
+$a^\prime \geq b^\prime$かつ$a^\prime \neq 0$ならば、$n = 0$と$m = \lfloor a\rfloor + 1$を選べば十分である。
+$a^\prime = b^\prime = 0$ならば、$0 < r - \lfloor r\rfloor < 1$なので、$n = 1$と$m = a - \lfloor r\rfloor$で十分である。\\
+したがって$a^\prime < b^\prime$と仮定する。すると$x < \frac{b^\prime - a^\prime}{2}$である$\exists x \in D$が存在する。すると$\frac{a^\prime}{x} + 1 \leq \left\lfloor\frac{a^\prime}{x} \right\rfloor + 1 < \frac{a^\prime}{x} + 2$なので、$a^\prime < a^\prime + x \leq x\left(\left\lfloor \frac{a^\prime}{x} \right\rfloor + 1\right) < a^\prime + 2x < b^\prime$である。
+$x = kr - \lfloor kr\rfloor$となる$k \in \mathbb{Z}$を選ぶ。そして$n = k\times \left(\left\lfloor \frac{a^\prime}{x}\right\rfloor + 1\right)$、$m = \lfloor a \rfloor - \lfloor nr \rfloor$を選ぶ。
+
+\subsection{$\sup\{\sin n:n \in \mathbb{Z}\} = 1$（朴成浩）}
+$E := \{\sin n: n \in \mathbb{Z}\}$とおく。すると$1$は$E$の上界である。
+$D := \{2\pi n + m: n, m \in \mathbb{Z}\}$とおく。
+$1$が$E$の上限でないとする。すなわち$\sin n \leq \alpha \ \forall n \in \mathbb{Z}$である$\exists \alpha \in \mathbb{R}$が$\alpha < 1$で存在する。
+しかし$D$は$\mathbb{R}$で稠密なので、$\arcsin(\alpha) < 2\pi n + m < \frac \pi 2$である$\exists n, m \in\mathbb{Z}$が存在する。すなわち$\alpha < \sin(m)$となり矛盾する。
+\end{document}
