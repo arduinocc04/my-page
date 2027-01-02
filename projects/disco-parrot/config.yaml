@@ -1,5 +1,9 @@
 status: active
 tags:
+  ko: ["배경화면", "wayland"]
   en: ["wallpaper", "wayland"]
+  jp: ["壁紙", "wayland"]
 description:
+  ko: Wayland 배경화면에 표시되는 Disco Elysium 명언
   en: Disco Elysium quote on wayland wallpaper
+  jp: Waylandの壁紙に表示するDisco Elysiumの名言

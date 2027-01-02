@@ -1,5 +1,9 @@
 status: complete
 tags:
+  ko: ["JS", "웹", "3d"]
   en: ["JS", "web", "3d"]
+  jp: ["JS", "ウェブ", "3d"]
 description:
+  ko: 만다라트 계획표를 3D로
   en: mandalart planner to 3d
+  jp: マンダラート計画表を3Dに

@@ -1,5 +1,9 @@
 status: active
 tags:
+  ko: ["Python", "SSG", "웹", "그래프", "블로그"]
   en: ["Python", "SSG", "web", "graph", "blog"]
+  jp: ["Python", "SSG", "ウェブ", "グラフ", "ブログ"]
 description:
+  ko: Python 정적 사이트 생성기
   en: Python SSG
+  jp: Python製静的サイトジェネレーター

@@ -1,5 +1,9 @@
 status: complete
 tags:
+  ko: ["C++", "이미지 처리"]
   en: ["C++", "image processing"]
+  jp: ["C++", "画像処理"]
 description:
+  ko: C++ 이미지-ASCII 변환기
   en: C++ Image to Ascii converter
+  jp: C++画像からASCIIへの変換ツール
