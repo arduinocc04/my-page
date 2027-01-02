@@ -610,8 +610,20 @@ article math {
 }
 
 .inlinks li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
   margin: 0;
   padding: 0;
+}
+
+.inlink-context {
+  margin: 0;
+  padding: 0 0 0 0.65rem;
+  border-left: 2px solid var(--paper-line);
+  color: var(--paper-muted);
+  font-size: 0.9em;
+  line-height: 1.55;
 }
 
 .inlinks a {
